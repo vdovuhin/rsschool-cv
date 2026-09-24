@@ -1,0 +1,57 @@
+@use "sass:math";
+/* Підключення шрифтів */
+/* Google Fonts (Plugin) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap");
+
+//@import "_mixins.scss";
+
+/* Локальне підключення шрифтів */
+//@import "_fonts.scss";
+@import "iconfont.scss";
+/* Скидання стилів */
+@import url("reset.css");
+/* Скидання змінних */
+@import "variables.scss";
+
+/* Основні стилі */
+body {
+	font-family: var(--font-family);
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--text-primary);
+	background-color: var(--text-inverse);
+}
+.wrapper {
+	min-height: 100%;
+	overflow: clip; /* clip */
+
+	display: flex;
+	flex-direction: column;
+
+	position: relative;
+	z-index: 2;
+}
+.wrapper > main {
+	flex-grow: 1;
+}
+
+/* --------------------- */
+
+[class*="__container"] {
+  max-width: 1390px;
+  padding-inline: 15px;
+  margin: 0 auto;
+}
+
+/* --------------------- */
+/* Стилі для header */
+@import "_header";
+/* Стилі для main */
+@import "_main";
+/* Стилі для footer */
+@import "_footer";
+//@import "common";
+
+/* БЕМ елементі @import */
+@import "_common.scss";

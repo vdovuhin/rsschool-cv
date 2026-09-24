@@ -1,0 +1,44 @@
+@font-face { 
+	font-family: "iconfont"; 
+	font-display: swap;
+	src: url("../fonts/iconfont.woff2") format("woff2"); 
+} 
+[class*="--icon-"]::before{
+	font-family: iconfont; 
+}
+	[class*="--icon-app"]::before { 
+		content: "\f101"; 
+	} 
+	[class*="--icon-arrow"]::before { 
+		content: "\f102"; 
+	} 
+	[class*="--icon-clock"]::before { 
+		content: "\f103"; 
+	} 
+	[class*="--icon-coffee-cup"]::before { 
+		content: "\f104"; 
+	} 
+	[class*="--icon-dark"]::before { 
+		content: "\f105"; 
+	} 
+	[class*="--icon-fecebook"]::before { 
+		content: "\f106"; 
+	} 
+	[class*="--icon-google"]::before { 
+		content: "\f107"; 
+	} 
+	[class*="--icon-instagram"]::before { 
+		content: "\f108"; 
+	} 
+	[class*="--icon-light"]::before { 
+		content: "\f109"; 
+	} 
+	[class*="--icon-map"]::before { 
+		content: "\f10a"; 
+	} 
+	[class*="--icon-tel"]::before { 
+		content: "\f10b"; 
+	} 
+	[class*="--icon-twitter"]::before { 
+		content: "\f10c"; 
+	} 
