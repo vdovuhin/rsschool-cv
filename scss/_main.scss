@@ -25,12 +25,18 @@
 .hero {
 	// .hero__container
 	&__container {
+	}
+	// .hero__blok
+	&__blok {
 		position: relative;
+		padding-block: 100px;
+		@media (max-width: 600px) {
+			padding-block: 60px;
+		}
 	}
 	// .hero__body
 	&__body {
-		width: 530px;
-		padding-block: 100px;
+		max-width: 530px;
 		margin-inline-start: 100px;
 		position: relative;
 		left: 0;
@@ -39,6 +45,12 @@
 		color: var(--text-inverse);
 		:not(:last-child) {
 			margin-block-end: 40px;
+		}
+		@media (max-width: 768px) {
+			margin-inline-start: 68px;
+		}
+		@media (max-width: 600px) {
+			margin-inline-start: 16px;
 		}
 	}
 	// .hero__title
@@ -50,31 +62,32 @@
 		span {
 			color: var(--text-accent);
 		}
+		@media (max-width: 600px) {
+			font-size: 40px;
+		}
 	}
 	// .hero__text
 	&__text {
 		line-height: 1.5;
 	}
 	// .hero__button
-	&__button {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		gap: 11px;
+	&__button {		
 		border-radius: 100px;
-		padding: 20px 65px;
+		padding: 20px 64px;
 		background-color: var(--text-inverse);
 		font-weight: 600;
 		line-height: 1.5;
 		color: var(--text-primary);
+		margin-block-end: 8px;
 		&::after {
+			padding-inline-start: 10px;
 			content: "\f104";
 			font-family: "iconfont";
 			font-display: swap;
 			src: url("../fonts/iconfont.woff2") format("woff2");
 			font-family: iconfont;
 			color: var(--text-inverse);
-			//display: none;
+			
 		}
 		&:hover {
 			&::after {
@@ -91,10 +104,13 @@
 	&__image {
 		border-radius: 40px;
 		position: absolute;
-		aspect-ratio: 1360 / 644;
+		width: 100%;
+		height: 100%;
+		//aspect-ratio: 1360 / 644;
 		left: 0;
 		top: 0;
 		img {
+			width: 100%;
 			height: 100%;
 			border-radius: 40px;
 			object-fit: cover;
@@ -116,6 +132,9 @@
 	// .favorit__swiper
 	&__swiper {
 		position: relative;
+		//display: flex;
+
+		overflow: hidden;
 	}
 }
 

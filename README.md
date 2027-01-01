@@ -1,14 +1,14 @@
-# Роман Вдовухин
+# Coffee House
 
-## Контакты
-* Location: Izmail, Ukraine
-* GitHub: vdovuhin
+Проєкт навчальної кав'ярні, розроблений під час JS FE Pre-School 2026.
 
-## О себе
-Technical specialist in consumer electronics repair, actively studying Frontend Development (HTML, CSS, JavaScript, TypeScript).
+## Технології
+- HTML5
+- SCSS (модульна структура)
+- JavaScript (Vanilla)
 
-## Навыки
-* HTML5, CSS3, SCSS, BEM
-* JavaScript, TypeScript
-* Git, GitHub
-
+## Функціонал
+- Адаптивна верстка
+- Перемикання тем (Світла/Темна)
+- Слайдер товарів
+- Навігація між сторінками

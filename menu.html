@@ -17,44 +17,43 @@
 </head>
 
 <body>
+	<!-- Підключення JS скрипта -->
+	<script src="js/script.js" defer></script>
 	<div class="wrapper ">
 		<header class="header">
 			<div class="header__container">
-				<div class="header__body">
-					<a target="_blank" href="index.html" class="header__logo logo">
-						<img class="logo__img" src="img/icons/logo.svg" alt="logo">
-					</a>
-					<nav class="header__nav nav">
-						<ul class="nav__list">
-							<li class="nav__item">
-								<a class="nav__link" href="#favorit">Favorite coffee</a>
-							</li>
-							<li class="nav__item">
-								<a class="nav__link" href="#about">About</a>
-							</li>
-							<li class="nav__item">
-								<a class="nav__link" href="#mobile">Mobile app</a>
-							</li>
-							<li class="nav__item">
-								<a class="nav__link" href="#contact">Contact us</a>
-							</li>
-						</ul>
-					</nav>
-					<div class="header__blok">
-						<div class="header__switch switch">
-							<a href="#" class="switch__link switch__link--active">
-								<img src="img/icons/sun.svg" alt="" class="switch__icon sun">
-							</a>
-							<a href="#" class="switch__link">
-								<img src="img/icons/dark.svg" alt="" class="switch__icon dark">
-							</a>
-						</div>
-						<div class="header__menu header__menu-activ">
-							<div class="header__link">Menu</div>
-							<img src="img/icons/menu.svg" alt="" class="header__img">
-						</div>
-						<button type="button" class="header__icon icon-menu"><span></span></button>
+				<a target="_blank" href="index.html" class="header__logo logo">
+					<img class="logo__img" src="img/icons/logo.svg" alt="logo">
+					<img class=" logo__dark logo__img" src="img/icons/logo-dark.svg" alt="logo">
+				</a>
+				<nav class="header__nav nav">
+					<ul class="nav__list">
+						<li class="nav__item">
+							<a class="nav__link" href="#favorit">Favorite coffee</a>
+						</li>
+						<li class="nav__item">
+							<a class="nav__link" href="#about">About</a>
+						</li>
+						<li class="nav__item">
+							<a class="nav__link" href="#mobile">Mobile app</a>
+						</li>
+						<li class="nav__item">
+							<a class="nav__link" href="#contact">Contact us</a>
+						</li>
+					</ul>
+					<a href="#menu" class="nav__menu menu-header">Menu</a>
+				</nav>
+				<div class="header__blok">
+					<div class="header__switch switch">
+						<a href="#" class="switch__link switch__link--active">
+							<img src="img/icons/sun.svg" alt="" class="switch__icon sun">
+						</a>
+						<a href="#" class="switch__link">
+							<img src="img/icons/dark.svg" alt="" class="switch__icon dark">
+						</a>
 					</div>
+					<a href="menu.html" class="header__menu menu-header">Menu</a>
+					<button type="button" class="header__icon icon-menu"></button>
 				</div>
 			</div>
 		</header>
